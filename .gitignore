@@ -1,0 +1,23 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+dist-ssr/
+build/
+coverage/
+.vercel/
+.cache/
+
+# Environment & Secrets (NEVER commit real credentials)
+.env
+.env.*
+!.env.example
+.env.local
+.env.production
+.env.development
+
+# Logs & OS Files
+*.log
+*.local
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
